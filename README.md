@@ -54,7 +54,7 @@ The Kali Linux endpoint was registered with the Wazuh Manager.
 
 The agent control utility confirmed that the Kali agent was active and connected.
 
-![Wazuh Agent Registration](screenshot/1.wazuh-agent-registration.png)
+![Wazuh Agent Registration](Screenshot/1.wazuh-agent-registration.png)
 
 ### 2. Wazuh Agent Dashboard
 
@@ -62,7 +62,7 @@ The Wazuh dashboard displayed the connected Kali endpoint.
 
 The dashboard showed one active agent, zero disconnected agents, and 100% agent coverage at the time of the screenshot.
 
-![Wazuh Agent Dashboard](screenshot/2-wazuh-agent-dashboard.png)
+![Wazuh Agent Dashboard](Screenshot/2-wazuh-agent-dashboard.png)
 
 ### 3. File Integrity Monitoring (FIM)
 
@@ -76,7 +76,7 @@ The test included:
 
 These operations were used to test file integrity monitoring.
 
-![FIM Test Operations](screenshot/3.fim-test-operations.png)
+![FIM Test Operations](Screenshot/3.fim-test-operations.png)
 
 ### 4. FIM Event Detection
 
@@ -88,7 +88,7 @@ The captured event identified the file path:
 
 The event was categorized as `added` and appeared in the Wazuh integrity monitoring events.
 
-![FIM File Detection](screenshot/4.fim-file-detection.png)
+![FIM File Detection](Screenshot/4.fim-file-detection.png)
 
 ### 5. Security Configuration Assessment (SCA)
 
@@ -106,7 +106,7 @@ The captured assessment reported:
 
 Several SSH hardening checks were marked as failed. These results provided visibility into security configuration weaknesses that could be investigated and remediated.
 
-![Security Configuration Assessment](screenshot/5.security-configuration-assessment.png)
+![Security Configuration Assessment](Screenshot/5.security-configuration-assessment.png)
 
 ### 6. SSH Authentication Attack Simulation
 
@@ -116,7 +116,7 @@ The attempts resulted in repeated authentication failures.
 
 This simulation was performed in the isolated lab environment to generate security events for monitoring.
 
-![SSH Attack Simulation](screenshot/6.ssh-attack-simulation.png)
+![SSH Attack Simulation](Screenshot/6.ssh-attack-simulation.png)
 
 ### 7. SSH Security Event Detection
 
@@ -131,7 +131,7 @@ Observed event descriptions included:
 
 The captured dashboard displayed 11 hits for the selected time range.
 
-![SSH Security Events](screenshot/7.ssh-security-events.png)
+![SSH Security Events](Screenshot/7.ssh-security-events.png)
 
 ## Key Results
 
