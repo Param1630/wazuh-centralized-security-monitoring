@@ -1,1 +1,1 @@
-Adding screenshots of wazuh-centralized-security-monitoring project.
+Add Wazuh implementation screenshots and security monitoring evidence
