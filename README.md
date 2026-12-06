@@ -62,7 +62,7 @@ The Wazuh dashboard displayed the connected Kali endpoint.
 
 The dashboard showed one active agent, zero disconnected agents, and 100% agent coverage at the time of the screenshot.
 
-![Wazuh Agent Dashboard](Screenshot/2-wazuh-agent-dashboard.png)
+![Wazuh Agent Dashboard](Screenshot/2.wazuh-agent-dashboard.png)
 
 ### 3. File Integrity Monitoring (FIM)
 
